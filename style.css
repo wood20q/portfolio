@@ -81,8 +81,20 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: clamp(1.5rem, 2vw, 2.5rem);
+  font-size: clamp(1.5rem, 3.5vw, 2.5rem);
   line-height: 1;
+}
+
+a:visited {
+  color: var(--text);
+}
+
+a:hover {
+  color: var(--maroon);
+}
+
+a.disabled {
+  display: none;
 }
 
 #headShot {
@@ -100,25 +112,35 @@ header {
 }
 
 .projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(540px, 1fr));
   background-color: var(--surface0);
   padding: 1em;
+  gap: 1em;
 }
 
 .project {
-  padding: 1em;
+  min-width: 540;
+  max-width: 750;
+  border-radius: 50px;
+  padding: 2em;
   display: grid;
   justify-items: center;
   background-color: var(--surface2);
 }
 
+.projectLinks {
+  font-size: clamp(1.5rem, 3.5vw, 2.5rem);
+  justify-self: end;
+}
+
 .project img {
   width: min(700px, 80%);
+  border-radius: inherit;
   height: auto;
 }
 
 footer {
-  position: fixed;
-  bottom: 0;
   width: 100%;
   background: var(--base);
 }
