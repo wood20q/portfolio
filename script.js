@@ -30,5 +30,5 @@ function turnEducation() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  turnExperience()
+  turnEducation()
 })
