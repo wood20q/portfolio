@@ -6,8 +6,10 @@
 html {
   background-color: var(--crust);
   color: var(--text);
+  scroll-padding-top: 4em;
 }
 
+/* Nav Bar */
 .navSpacer {
   height: 3em;
 }
@@ -22,21 +24,26 @@ html {
 }
 
 .navBar li {
+  list-style: none;
+}
+
+.navBar li a {
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 0 1em;
-  list-style: none;
   font-size: 1.1em;
   height: 100%;
 }
 
-.navBar li.active,
-.navBar li:hover {
+.navBar li a:hover,
+.navBar li a.active {
   background-color: var(--mauve);
   color: var(--crust)
 }
 
+
+/* Header */
 header {
   display: flex;
   justify-content: center;
@@ -85,6 +92,11 @@ header {
   line-height: 1;
 }
 
+a {
+  color: var(--text);
+  text-decoration: none;
+}
+
 a:visited {
   color: var(--text);
 }
@@ -93,7 +105,7 @@ a:hover {
   color: var(--maroon);
 }
 
-a.disabled {
+.disabled {
   display: none;
 }
 
@@ -111,20 +123,86 @@ a.disabled {
   align-self: center;
 }
 
+/* About Me Section */
+.aboutMe {
+  padding: 1em;
+}
+
+.gridContainer {
+  display: grid;
+  gap: 1em;
+  justify-items: center;
+}
+
+.selectorBar {
+  display: flex;
+  background-color: var(--base);
+  border-radius: 25px;
+}
+
+.selector {
+  padding: 0.75em;
+  border-radius: inherit;
+  background-color: inherit;
+  cursor: pointer;
+}
+
+.selector.selected {
+  background-color: var(--surface2);
+}
+
+.experience,
+.education {
+  display: none
+}
+
+.experience.selected,
+.education.selected {
+  display: grid;
+  gap: 1em;
+}
+
+.job {
+  display: grid;
+  max-width: 1000px;
+  grid-template-columns: 1em 1fr;
+  grid-template-rows: auto;
+  grid-template-areas: 
+    "jobTitle jobTitle"
+    "spacer description";
+}
+
+.job h2 {grid-area: jobTitle;}
+.job p {grid-area: description;}
+
+.job hr {
+  grid-area: spacer;
+  background-color: var(--text);
+  border: none;
+  width: 15%;
+  justify-self: center;
+}
+
+.education article {
+  width: 100%;
+}
+
+/* Project gird */
 .projects-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(540px, 1fr));
-  background-color: var(--surface0);
+  /* background-color: var(--surface0); */
+  justify-items: center;
   padding: 1em;
   gap: 1em;
 }
 
 .project {
-  min-width: 540;
-  max-width: 750;
+  max-width: 1000px;
   border-radius: 50px;
   padding: 2em;
   display: grid;
+  gap: 0.5em;
   justify-items: center;
   background-color: var(--surface2);
 }

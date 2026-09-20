@@ -6,11 +6,12 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
   <title>Portfolio</title>
 </head>
 <body>
-  <div class="navSpacer">Fun Easter Egg</div>
-  <header>
+  <div class="navSpacer"></div>
+  <header id="top">
     <div class="headerGrid">
       <div class="titleGroup">
         <h1 id="headerTitle">Chad Quick</h1>
@@ -24,13 +25,38 @@
   </header>
   <nav>
     <ul class="navBar">
-      <li class="active">Home</li>
-      <li>Projects</li>
-      <li>About Me</li>
-      <li>Contact Me</li>
+      <li><a class="active" href="#top">Home</a></li>
+      <li><a href="#aboutMe">About Me</li></a>
+      <li><a href="#projects-container">Projects</li></a>
+      <li class="disabled"><a href="">Contact Me</li></a>
     </ul>
   </nav>
-  <div class="projects-container">
+  <div class="aboutMe" id="aboutMe">
+    <div class="gridContainer">
+      <div class="selectorBar">
+        <h2 class="selector disabled" id="experienceSelector">Experience</h2>
+        <h2 class="selector" id="educationSelector">Education</h2>
+      </div>
+      <div class="experience disabled" id="experienceDiv">
+        <article class="job" id="job1">
+          <h2>This is Job 1</h2>
+          <hr>
+          <p>This is info about the first job lol. Now i am testing a very long description to test all of the wrapping and auto adjust. I don't fully know what I should actually put in here because this is a testing job and not a real job lol.</p>
+        </article>
+      </div>
+      <div class="education" id="educationDiv">
+        <article id="highSchool">
+          <h2>High School:</h2>
+          <p>Graduated with Honors</p>
+        </article>
+        <article id="college">
+          <h2>Wartburg:</h2>
+          <p>Studying Computer Science (BA) and Engineering (BA) with a minor in Data Analytics</p>
+        </article>
+      </div>
+    </div>
+  </div>
+  <div class="projects-container" id="projects-container">
     <div class="project" id="project1">
       <img src="images/courseSchedular.png" alt="Image showing off the Course Schedular">
       <h2>Course Schedular</h2>
