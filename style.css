@@ -202,17 +202,45 @@ a:hover {
   border-radius: 50px;
   padding: 2em;
   display: grid;
-  gap: 0.5em;
+  gap: 0.75em;
   justify-items: center;
   background-color: var(--surface2);
+  grid-template-areas:
+  "projectImg projectImg"
+  "projectTitle projectTitle"
+  "projectText projectText"
+  "projectTags projectLinks";
+}
+
+.typeTags {
+  grid-area: projectTags;
+  justify-self: start;
+}
+
+.typeTags ul {
+  display: flex;
+  gap: 0.75em;
+  list-style: none;
+}
+
+.typeTags li {
+  border-color: var(--mauve);
+  border-style: solid;
+  border-radius: 25px;
+  padding: 0.5em;
 }
 
 .projectLinks {
+  grid-area: projectLinks;
   font-size: clamp(1.5rem, 3.5vw, 2.5rem);
   justify-self: end;
 }
 
+.project h2 {grid-area: projectTitle;}
+.project p {grid-area: projectText;}
+
 .project img {
+  grid-area: projectImg;
   width: min(700px, 80%);
   border-radius: inherit;
   height: auto;
