@@ -272,4 +272,9 @@ footer {
     'titleGroup'
     'headerText';
   }
+
+  .projects-container {
+    grid-template-columns: auto;
+  }
+  
 }
