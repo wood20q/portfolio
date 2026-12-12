@@ -242,7 +242,7 @@ a:hover {
 .project img {
   grid-area: projectImg;
   width: min(700px, 80%);
-  border-radius: inherit;
+  border-radius: 15px;
   height: auto;
 }
 
